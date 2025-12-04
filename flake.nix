@@ -30,7 +30,7 @@
           default = pkgs.mkShell rec {
             packages =
               [
-                fenix.packages.${system}.default.toolchain
+                fenix.packages.${system}.stable.toolchain
               ]
               ++ (with pkgs; [
                 rust-analyzer
